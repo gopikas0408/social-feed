@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Social Feed Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h2>Social Feed Pro</h2>
+
+    <div class="buttons">
+        <button id="darkToggle">🌙</button>
+        <button id="resetBtn" onclick="resetFeed()">♻ Reset All</button>
+    </div>
+</div>
+
+<div class="create-section">
+    <textarea id="postText" placeholder="Share something..."></textarea>
+    <input type="file" id="imgUpload" accept="image/*">
+    <button onclick="addPost()">Post</button>
+</div>
+
+<div id="feed"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
